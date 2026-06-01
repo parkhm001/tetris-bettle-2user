@@ -1,0 +1,6 @@
+{
+  "name": "Battle Tetris",
+  "description": "A local 2-player/VS AI battle Tetris game with line clearance attack mechanics and high-fidelity casual visual style.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
